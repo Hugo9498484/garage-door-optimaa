@@ -74399,7 +74399,407 @@
     {
       "state": "ohio",
       "city": "east-palestine"
+    },
+    {
+      "state": "ohio",
+      "city": "east-rochester"
+    },
+    {
+      "state": "ohio",
+      "city": "east-sparta"
+    },
+    {
+      "state": "ohio",
+      "city": "east-springfield"
+    },
+    {
+      "state": "ohio",
+      "city": "eastlake"
+    },
+    {
+      "state": "ohio",
+      "city": "eaton"
+    },
+    {
+      "state": "ohio",
+      "city": "eaton-estates"
+    },
+    {
+      "state": "ohio",
+      "city": "edgerton"
+    },
+    {
+      "state": "ohio",
+      "city": "edgewood"
+    },
+    {
+      "state": "ohio",
+      "city": "edison"
+    },
+    {
+      "state": "ohio",
+      "city": "edon"
+    },
+    {
+      "state": "ohio",
+      "city": "eldorado"
+    },
+    {
+      "state": "ohio",
+      "city": "elgin"
+    },
+    {
+      "state": "ohio",
+      "city": "elida"
+    },
+    {
+      "state": "ohio",
+      "city": "elizabethtown"
+    },
+    {
+      "state": "ohio",
+      "city": "elmore"
+    },
+    {
+      "state": "ohio",
+      "city": "elmwood-place"
+    },
+    {
+      "state": "ohio",
+      "city": "elyria"
+    },
+    {
+      "state": "ohio",
+      "city": "empire"
+    },
+    {
+      "state": "ohio",
+      "city": "englewood"
+    },
+    {
+      "state": "ohio",
+      "city": "enon"
+    },
+    {
+      "state": "ohio",
+      "city": "etna"
+    },
+    {
+      "state": "ohio",
+      "city": "euclid"
+    },
+    {
+      "state": "ohio",
+      "city": "evendale"
+    },
+    {
+      "state": "ohio",
+      "city": "fairborn"
+    },
+    {
+      "state": "ohio",
+      "city": "fairfax"
+    },
+    {
+      "state": "ohio",
+      "city": "fairfield"
+    },
+    {
+      "state": "ohio",
+      "city": "fairfield-beach"
+    },
+    {
+      "state": "ohio",
+      "city": "fairlawn"
+    },
+    {
+      "state": "ohio",
+      "city": "fairport-harbor"
+    },
+    {
+      "state": "ohio",
+      "city": "fairview"
+    },
+    {
+      "state": "ohio",
+      "city": "fairview-park"
+    },
+    {
+      "state": "ohio",
+      "city": "farmersville"
+    },
+    {
+      "state": "ohio",
+      "city": "fayette"
+    },
+    {
+      "state": "ohio",
+      "city": "fayetteville"
+    },
+    {
+      "state": "ohio",
+      "city": "felicity"
+    },
+    {
+      "state": "ohio",
+      "city": "findlay"
+    },
+    {
+      "state": "ohio",
+      "city": "finneytown"
+    },
+    {
+      "state": "ohio",
+      "city": "five-points"
+    },
+    {
+      "state": "ohio",
+      "city": "flat-rock"
+    },
+    {
+      "state": "ohio",
+      "city": "fletcher"
+    },
+    {
+      "state": "ohio",
+      "city": "florida"
+    },
+    {
+      "state": "ohio",
+      "city": "flushing"
+    },
+    {
+      "state": "ohio",
+      "city": "forest"
+    },
+    {
+      "state": "ohio",
+      "city": "forest-park"
+    },
+    {
+      "state": "ohio",
+      "city": "forestville"
+    },
+    {
+      "state": "ohio",
+      "city": "fort-jennings"
+    },
+    {
+      "state": "ohio",
+      "city": "fort-loramie"
+    },
+    {
+      "state": "ohio",
+      "city": "fort-recovery"
+    },
+    {
+      "state": "ohio",
+      "city": "fort-seneca"
+    },
+    {
+      "state": "ohio",
+      "city": "fort-shawnee"
+    },
+    {
+      "state": "ohio",
+      "city": "fostoria"
+    },
+    {
+      "state": "ohio",
+      "city": "four-bridges"
+    },
+    {
+      "state": "ohio",
+      "city": "frankfort"
+    },
+    {
+      "state": "ohio",
+      "city": "franklin"
+    },
+    {
+      "state": "ohio",
+      "city": "franklin-furnace"
+    },
+    {
+      "state": "ohio",
+      "city": "frazeysburg"
+    },
+    {
+      "state": "ohio",
+      "city": "fredericksburg"
+    },
+    {
+      "state": "ohio",
+      "city": "fredericktown"
+    },
+    {
+      "state": "ohio",
+      "city": "freeport"
+    },
+    {
+      "state": "ohio",
+      "city": "fremont"
+    },
+    {
+      "state": "ohio",
+      "city": "fresno"
+    },
+    {
+      "state": "ohio",
+      "city": "friendship"
+    },
+    {
+      "state": "ohio",
+      "city": "fruit-hill"
+    },
+    {
+      "state": "ohio",
+      "city": "fulton"
+    },
+    {
+      "state": "ohio",
+      "city": "fultonham"
+    },
+    {
+      "state": "ohio",
+      "city": "gahanna"
+    },
+    {
+      "state": "ohio",
+      "city": "galena"
+    },
+    {
+      "state": "ohio",
+      "city": "galion"
+    },
+    {
+      "state": "ohio",
+      "city": "gallipolis"
+    },
+    {
+      "state": "ohio",
+      "city": "gambier"
+    },
+    {
+      "state": "ohio",
+      "city": "gann"
+    },
+    {
+      "state": "ohio",
+      "city": "garfield-heights"
+    },
+    {
+      "state": "ohio",
+      "city": "garrettsville"
+    },
+    {
+      "state": "ohio",
+      "city": "gates-mills"
+    },
+    {
+      "state": "ohio",
+      "city": "geneva"
+    },
+    {
+      "state": "ohio",
+      "city": "geneva-on-the-lake"
+    },
+    {
+      "state": "ohio",
+      "city": "genoa"
+    },
+    {
+      "state": "ohio",
+      "city": "georgetown"
+    },
+    {
+      "state": "ohio",
+      "city": "germantown"
+    },
+    {
+      "state": "ohio",
+      "city": "gettysburg"
+    },
+    {
+      "state": "ohio",
+      "city": "gibsonburg"
+    },
+    {
+      "state": "ohio",
+      "city": "gilboa"
+    },
+    {
+      "state": "ohio",
+      "city": "girard"
+    },
+    {
+      "state": "ohio",
+      "city": "glandorf"
+    },
+    {
+      "state": "ohio",
+      "city": "glencoe"
+    },
+    {
+      "state": "ohio",
+      "city": "glendale"
+    },
+    {
+      "state": "ohio",
+      "city": "glenford"
+    },
+    {
+      "state": "ohio",
+      "city": "glenmont"
+    },
+    {
+      "state": "ohio",
+      "city": "glenmoor"
+    },
+    {
+      "state": "ohio",
+      "city": "glenwillow"
+    },
+    {
+      "state": "ohio",
+      "city": "gloria-glens-park"
+    },
+    {
+      "state": "ohio",
+      "city": "glouster"
+    },
+    {
+      "state": "ohio",
+      "city": "gnadenhutten"
+    },
+    {
+      "state": "ohio",
+      "city": "golf-manor"
+    },
+    {
+      "state": "ohio",
+      "city": "good-hope"
+    },
+    {
+      "state": "ohio",
+      "city": "gordon"
+    },
+    {
+      "state": "ohio",
+      "city": "goshen"
+    },
+    {
+      "state": "ohio",
+      "city": "grafton"
+    },
+    {
+      "state": "ohio",
+      "city": "grand-rapids"
+    },
+    {
+      "state": "ohio",
+      "city": "grand-river"
     }
   ],
-  "generatedAt": "2026-11-30T21:48:28.744Z"
+  "generatedAt": "2026-12-02T06:20:59.714Z"
 }
