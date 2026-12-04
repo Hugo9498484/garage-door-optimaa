@@ -75199,7 +75199,407 @@
     {
       "state": "ohio",
       "city": "jewett"
+    },
+    {
+      "state": "ohio",
+      "city": "johnstown"
+    },
+    {
+      "state": "ohio",
+      "city": "junction-city"
+    },
+    {
+      "state": "ohio",
+      "city": "kalida"
+    },
+    {
+      "state": "ohio",
+      "city": "kanauga"
+    },
+    {
+      "state": "ohio",
+      "city": "kansas"
+    },
+    {
+      "state": "ohio",
+      "city": "kelleys-island"
+    },
+    {
+      "state": "ohio",
+      "city": "kent"
+    },
+    {
+      "state": "ohio",
+      "city": "kenton"
+    },
+    {
+      "state": "ohio",
+      "city": "kenwood"
+    },
+    {
+      "state": "ohio",
+      "city": "kettering"
+    },
+    {
+      "state": "ohio",
+      "city": "kettlersville"
+    },
+    {
+      "state": "ohio",
+      "city": "kidron"
+    },
+    {
+      "state": "ohio",
+      "city": "kilbourne"
+    },
+    {
+      "state": "ohio",
+      "city": "killbuck"
+    },
+    {
+      "state": "ohio",
+      "city": "kimbolton"
+    },
+    {
+      "state": "ohio",
+      "city": "kings-mills"
+    },
+    {
+      "state": "ohio",
+      "city": "kingston"
+    },
+    {
+      "state": "ohio",
+      "city": "kinsman-center"
+    },
+    {
+      "state": "ohio",
+      "city": "kipton"
+    },
+    {
+      "state": "ohio",
+      "city": "kirby"
+    },
+    {
+      "state": "ohio",
+      "city": "kirkersville"
+    },
+    {
+      "state": "ohio",
+      "city": "kirtland"
+    },
+    {
+      "state": "ohio",
+      "city": "kirtland-hills"
+    },
+    {
+      "state": "ohio",
+      "city": "kunkle"
+    },
+    {
+      "state": "ohio",
+      "city": "la-croft"
+    },
+    {
+      "state": "ohio",
+      "city": "la-rue"
+    },
+    {
+      "state": "ohio",
+      "city": "lafayette"
+    },
+    {
+      "state": "ohio",
+      "city": "lafferty"
+    },
+    {
+      "state": "ohio",
+      "city": "lagrange"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-buckhorn"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-darby"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-lakengren"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-lorelei"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-milton"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-mohawk"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-seneca"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-tomahawk"
+    },
+    {
+      "state": "ohio",
+      "city": "lake-waynoka"
+    },
+    {
+      "state": "ohio",
+      "city": "lakeline"
+    },
+    {
+      "state": "ohio",
+      "city": "lakemore"
+    },
+    {
+      "state": "ohio",
+      "city": "lakeside"
+    },
+    {
+      "state": "ohio",
+      "city": "lakeview"
+    },
+    {
+      "state": "ohio",
+      "city": "lakewood"
+    },
+    {
+      "state": "ohio",
+      "city": "lancaster"
+    },
+    {
+      "state": "ohio",
+      "city": "landen"
+    },
+    {
+      "state": "ohio",
+      "city": "lansing"
+    },
+    {
+      "state": "ohio",
+      "city": "latty"
+    },
+    {
+      "state": "ohio",
+      "city": "laura"
+    },
+    {
+      "state": "ohio",
+      "city": "laurelville"
+    },
+    {
+      "state": "ohio",
+      "city": "leavittsburg"
+    },
+    {
+      "state": "ohio",
+      "city": "lebanon"
+    },
+    {
+      "state": "ohio",
+      "city": "leesburg"
+    },
+    {
+      "state": "ohio",
+      "city": "leesville"
+    },
+    {
+      "state": "ohio",
+      "city": "leetonia"
+    },
+    {
+      "state": "ohio",
+      "city": "leipsic"
+    },
+    {
+      "state": "ohio",
+      "city": "lewisburg"
+    },
+    {
+      "state": "ohio",
+      "city": "lewistown"
+    },
+    {
+      "state": "ohio",
+      "city": "lewisville"
+    },
+    {
+      "state": "ohio",
+      "city": "lexington"
+    },
+    {
+      "state": "ohio",
+      "city": "liberty-center"
+    },
+    {
+      "state": "ohio",
+      "city": "lima"
+    },
+    {
+      "state": "ohio",
+      "city": "limaville"
+    },
+    {
+      "state": "ohio",
+      "city": "lincoln-heights"
+    },
+    {
+      "state": "ohio",
+      "city": "lincoln-village"
+    },
+    {
+      "state": "ohio",
+      "city": "lindsey"
+    },
+    {
+      "state": "ohio",
+      "city": "linndale"
+    },
+    {
+      "state": "ohio",
+      "city": "lisbon"
+    },
+    {
+      "state": "ohio",
+      "city": "lithopolis"
+    },
+    {
+      "state": "ohio",
+      "city": "little-hocking"
+    },
+    {
+      "state": "ohio",
+      "city": "lockbourne"
+    },
+    {
+      "state": "ohio",
+      "city": "lockington"
+    },
+    {
+      "state": "ohio",
+      "city": "lockland"
+    },
+    {
+      "state": "ohio",
+      "city": "lodi"
+    },
+    {
+      "state": "ohio",
+      "city": "logan"
+    },
+    {
+      "state": "ohio",
+      "city": "logan-elm-village"
+    },
+    {
+      "state": "ohio",
+      "city": "london"
+    },
+    {
+      "state": "ohio",
+      "city": "lorain"
+    },
+    {
+      "state": "ohio",
+      "city": "lordstown"
+    },
+    {
+      "state": "ohio",
+      "city": "lore-city"
+    },
+    {
+      "state": "ohio",
+      "city": "loudonville"
+    },
+    {
+      "state": "ohio",
+      "city": "louisville"
+    },
+    {
+      "state": "ohio",
+      "city": "loveland"
+    },
+    {
+      "state": "ohio",
+      "city": "loveland-park"
+    },
+    {
+      "state": "ohio",
+      "city": "lowell"
+    },
+    {
+      "state": "ohio",
+      "city": "lowellville"
+    },
+    {
+      "state": "ohio",
+      "city": "lower-salem"
+    },
+    {
+      "state": "ohio",
+      "city": "lucas"
+    },
+    {
+      "state": "ohio",
+      "city": "lucasville"
+    },
+    {
+      "state": "ohio",
+      "city": "luckey"
+    },
+    {
+      "state": "ohio",
+      "city": "ludlow-falls"
+    },
+    {
+      "state": "ohio",
+      "city": "lynchburg"
+    },
+    {
+      "state": "ohio",
+      "city": "lyndhurst"
+    },
+    {
+      "state": "ohio",
+      "city": "lyons"
+    },
+    {
+      "state": "ohio",
+      "city": "macedonia"
+    },
+    {
+      "state": "ohio",
+      "city": "mack"
+    },
+    {
+      "state": "ohio",
+      "city": "macksburg"
+    },
+    {
+      "state": "ohio",
+      "city": "madeira"
+    },
+    {
+      "state": "ohio",
+      "city": "madison"
+    },
+    {
+      "state": "ohio",
+      "city": "magnetic-springs"
+    },
+    {
+      "state": "ohio",
+      "city": "magnolia"
     }
   ],
-  "generatedAt": "2026-12-03T10:50:20.844Z"
+  "generatedAt": "2026-12-04T17:33:26.396Z"
 }
