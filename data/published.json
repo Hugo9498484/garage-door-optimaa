@@ -81199,7 +81199,407 @@
     {
       "state": "oregon",
       "city": "crabtree"
+    },
+    {
+      "state": "oregon",
+      "city": "crane"
+    },
+    {
+      "state": "oregon",
+      "city": "crawfordsville"
+    },
+    {
+      "state": "oregon",
+      "city": "creswell"
+    },
+    {
+      "state": "oregon",
+      "city": "crooked-river-ranch"
+    },
+    {
+      "state": "oregon",
+      "city": "culver"
+    },
+    {
+      "state": "oregon",
+      "city": "dallas"
+    },
+    {
+      "state": "oregon",
+      "city": "damascus"
+    },
+    {
+      "state": "oregon",
+      "city": "days-creek"
+    },
+    {
+      "state": "oregon",
+      "city": "dayton"
+    },
+    {
+      "state": "oregon",
+      "city": "dayville"
+    },
+    {
+      "state": "oregon",
+      "city": "deer-island"
+    },
+    {
+      "state": "oregon",
+      "city": "depoe-bay"
+    },
+    {
+      "state": "oregon",
+      "city": "deschutes-river-woods"
+    },
+    {
+      "state": "oregon",
+      "city": "detroit"
+    },
+    {
+      "state": "oregon",
+      "city": "dillard"
+    },
+    {
+      "state": "oregon",
+      "city": "donald"
+    },
+    {
+      "state": "oregon",
+      "city": "drain"
+    },
+    {
+      "state": "oregon",
+      "city": "dufur"
+    },
+    {
+      "state": "oregon",
+      "city": "dundee"
+    },
+    {
+      "state": "oregon",
+      "city": "dunes-city"
+    },
+    {
+      "state": "oregon",
+      "city": "durham"
+    },
+    {
+      "state": "oregon",
+      "city": "eagle-crest"
+    },
+    {
+      "state": "oregon",
+      "city": "eagle-point"
+    },
+    {
+      "state": "oregon",
+      "city": "echo"
+    },
+    {
+      "state": "oregon",
+      "city": "elgin"
+    },
+    {
+      "state": "oregon",
+      "city": "elkton"
+    },
+    {
+      "state": "oregon",
+      "city": "enterprise"
+    },
+    {
+      "state": "oregon",
+      "city": "estacada"
+    },
+    {
+      "state": "oregon",
+      "city": "eugene"
+    },
+    {
+      "state": "oregon",
+      "city": "fair-oaks"
+    },
+    {
+      "state": "oregon",
+      "city": "fairview"
+    },
+    {
+      "state": "oregon",
+      "city": "falls-city"
+    },
+    {
+      "state": "oregon",
+      "city": "florence"
+    },
+    {
+      "state": "oregon",
+      "city": "foots-creek"
+    },
+    {
+      "state": "oregon",
+      "city": "forest-grove"
+    },
+    {
+      "state": "oregon",
+      "city": "fort-hill"
+    },
+    {
+      "state": "oregon",
+      "city": "fossil"
+    },
+    {
+      "state": "oregon",
+      "city": "four-corners"
+    },
+    {
+      "state": "oregon",
+      "city": "garden-home-whitford"
+    },
+    {
+      "state": "oregon",
+      "city": "gardiner"
+    },
+    {
+      "state": "oregon",
+      "city": "garibaldi"
+    },
+    {
+      "state": "oregon",
+      "city": "gaston"
+    },
+    {
+      "state": "oregon",
+      "city": "gates"
+    },
+    {
+      "state": "oregon",
+      "city": "gearhart"
+    },
+    {
+      "state": "oregon",
+      "city": "gervais"
+    },
+    {
+      "state": "oregon",
+      "city": "gladstone"
+    },
+    {
+      "state": "oregon",
+      "city": "glasgow"
+    },
+    {
+      "state": "oregon",
+      "city": "glendale"
+    },
+    {
+      "state": "oregon",
+      "city": "glide"
+    },
+    {
+      "state": "oregon",
+      "city": "gold-beach"
+    },
+    {
+      "state": "oregon",
+      "city": "gold-hill"
+    },
+    {
+      "state": "oregon",
+      "city": "gopher-flats"
+    },
+    {
+      "state": "oregon",
+      "city": "government-camp"
+    },
+    {
+      "state": "oregon",
+      "city": "grand-ronde"
+    },
+    {
+      "state": "oregon",
+      "city": "granite"
+    },
+    {
+      "state": "oregon",
+      "city": "grants-pass"
+    },
+    {
+      "state": "oregon",
+      "city": "grass-valley"
+    },
+    {
+      "state": "oregon",
+      "city": "green"
+    },
+    {
+      "state": "oregon",
+      "city": "gresham"
+    },
+    {
+      "state": "oregon",
+      "city": "haines"
+    },
+    {
+      "state": "oregon",
+      "city": "halfway"
+    },
+    {
+      "state": "oregon",
+      "city": "halsey"
+    },
+    {
+      "state": "oregon",
+      "city": "happy-valley"
+    },
+    {
+      "state": "oregon",
+      "city": "harbor"
+    },
+    {
+      "state": "oregon",
+      "city": "harper"
+    },
+    {
+      "state": "oregon",
+      "city": "harrisburg"
+    },
+    {
+      "state": "oregon",
+      "city": "hayesville"
+    },
+    {
+      "state": "oregon",
+      "city": "hebo"
+    },
+    {
+      "state": "oregon",
+      "city": "helix"
+    },
+    {
+      "state": "oregon",
+      "city": "heppner"
+    },
+    {
+      "state": "oregon",
+      "city": "hermiston"
+    },
+    {
+      "state": "oregon",
+      "city": "hillsboro"
+    },
+    {
+      "state": "oregon",
+      "city": "hines"
+    },
+    {
+      "state": "oregon",
+      "city": "holley"
+    },
+    {
+      "state": "oregon",
+      "city": "hood-river"
+    },
+    {
+      "state": "oregon",
+      "city": "hubbard"
+    },
+    {
+      "state": "oregon",
+      "city": "huntington"
+    },
+    {
+      "state": "oregon",
+      "city": "idanha"
+    },
+    {
+      "state": "oregon",
+      "city": "idaville"
+    },
+    {
+      "state": "oregon",
+      "city": "imbler"
+    },
+    {
+      "state": "oregon",
+      "city": "independence"
+    },
+    {
+      "state": "oregon",
+      "city": "ione"
+    },
+    {
+      "state": "oregon",
+      "city": "irrigon"
+    },
+    {
+      "state": "oregon",
+      "city": "island-city"
+    },
+    {
+      "state": "oregon",
+      "city": "jacksonville"
+    },
+    {
+      "state": "oregon",
+      "city": "jeffers-gardens"
+    },
+    {
+      "state": "oregon",
+      "city": "jefferson"
+    },
+    {
+      "state": "oregon",
+      "city": "jennings-lodge"
+    },
+    {
+      "state": "oregon",
+      "city": "john-day"
+    },
+    {
+      "state": "oregon",
+      "city": "johnson-city"
+    },
+    {
+      "state": "oregon",
+      "city": "jordan-valley"
+    },
+    {
+      "state": "oregon",
+      "city": "joseph"
+    },
+    {
+      "state": "oregon",
+      "city": "junction-city"
+    },
+    {
+      "state": "oregon",
+      "city": "juntura"
+    },
+    {
+      "state": "oregon",
+      "city": "keizer"
+    },
+    {
+      "state": "oregon",
+      "city": "kerby"
+    },
+    {
+      "state": "oregon",
+      "city": "king-city"
+    },
+    {
+      "state": "oregon",
+      "city": "kings-valley"
+    },
+    {
+      "state": "oregon",
+      "city": "kirkpatrick"
+    },
+    {
+      "state": "oregon",
+      "city": "klamath-falls"
     }
   ],
-  "generatedAt": "2026-12-18T15:29:50.411Z"
+  "generatedAt": "2026-12-19T14:48:38.200Z"
 }
