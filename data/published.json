@@ -82399,7 +82399,407 @@
     {
       "state": "oregon",
       "city": "yachats"
+    },
+    {
+      "state": "oregon",
+      "city": "yamhill"
+    },
+    {
+      "state": "oregon",
+      "city": "yoncalla"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "aaronsburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "abbottstown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ackermanville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "adamsburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "adamstown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "adamsville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "akron"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "alba"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "albion"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "albrightsville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "alburtis"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "aldan"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "alexandria"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "alfarata"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "aliquippa"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "alleghenyville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allenport"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allensville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allentown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allenwood"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allison"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allison-park"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "allport"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "almedia"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "alsace-manor"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "altamont"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "altoona"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ambler"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ambridge"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "amity-gardens"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ancient-oaks"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "apollo"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "applewold"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arcadia-university"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "archbald"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ardmore"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arendtsville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "aristes"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arlington-heights"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arnold"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arnold-city"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arnot"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "arona"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ashland"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ashley"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ashville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "aspers"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "aspinwall"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "atglen"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "athens"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "atkinson-mills"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "atlantic"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "atlas"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "atlasburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "atwood"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "audubon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "austin"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avalon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avella"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avis"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avoca"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avondale"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avonia"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "avonmore"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "baden"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "baidland"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "baileyville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bainbridge"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bairdford"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bakerstown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "baldwin"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bally"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bangor"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "barkeyville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "barrville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bath"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "baumstown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beallsville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bear-creek-village"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bear-lake"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bear-rocks"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beaver"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beaver-falls"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beaver-meadows"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beaver-springs"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beaverdale"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beavertown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bechtelsville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "beech-mountain-lakes"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bell-acres"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "belle-vernon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bellefonte"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "belleville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bellevue"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "bellwood"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "belmont"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "ben-avon"
     }
   ],
-  "generatedAt": "2026-12-21T18:24:49.039Z"
+  "generatedAt": "2026-12-22T16:19:52.499Z"
 }
