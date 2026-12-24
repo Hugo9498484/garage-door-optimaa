@@ -83199,7 +83199,407 @@
     {
       "state": "pennsylvania",
       "city": "carnegie"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "carnot-moon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "carroll-valley"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "carrolltown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cashtown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cassandra"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "casselman"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cassville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "castle-shannon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "catasauqua"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "catawissa"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cecil-bishop"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cedar-crest"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cementon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "centerport"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "centerville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "central-city"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "centralia"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "centre-hall"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cetronia"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chalfant"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chalfont"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chalkhill"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chambersburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chapman"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "charleroi"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chase"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cherry-valley"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cherryville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chest-springs"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chester"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chester-heights"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chester-hill"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chesterbrook"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cheswick"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chevy-chase-heights"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chewton"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cheyney-university"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chicora"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "chinchilla"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "christiana"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "church-hill"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "churchill"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "churchtown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "churchville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clairton"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clarence"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clarendon"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clarion"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clark"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clarks-green"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clarks-summit"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clarksville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "claysburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "claysville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clearfield"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cleona"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clifton-heights"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clinton"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clintonville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "clymer"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coal-center"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coaldale"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coalmont"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coalport"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coatesville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coburn"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cochranton"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cochranville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cokeburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "collegeville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "collingdale"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "collinsburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "colonial-park"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "colony-park"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "columbia"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "colver"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "colwyn"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "commodore"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conashaugh-lakes"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "confluence"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conneaut-lake"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conneaut-lakeshore"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conneautville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "connellsville"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conshohocken"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conway"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "conyngham"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coopersburg"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cooperstown"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coplay"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coral"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coraopolis"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cornwall"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "cornwells-heights"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "corry"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "corsica"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "coudersport"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "courtdale"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "crabtree"
+    },
+    {
+      "state": "pennsylvania",
+      "city": "crafton"
     }
   ],
-  "generatedAt": "2026-12-23T16:07:31.405Z"
+  "generatedAt": "2026-12-24T16:00:06.040Z"
 }
